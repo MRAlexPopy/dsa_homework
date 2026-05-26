@@ -1,0 +1,7 @@
+6
+push 10
+push 20
+size
+get 0
+pop
+size

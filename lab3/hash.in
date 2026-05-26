@@ -1,0 +1,7 @@
+6
+insert 5
+insert 13
+exists 5
+exists 13
+erase 5
+exists 5

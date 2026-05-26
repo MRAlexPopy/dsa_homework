@@ -1,0 +1,7 @@
+6
+insert 1
+insert 9
+exists 1
+exists 9
+erase 1
+exists 1

@@ -1,0 +1,9 @@
+8
+insert 10
+insert 5
+insert 15
+exists 5
+successor 5
+predecessor 15
+erase 5
+exists 5

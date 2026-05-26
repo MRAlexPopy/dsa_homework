@@ -1,0 +1,7 @@
+6
+push_back 10
+push_front 20
+print
+pop_back
+print
+pop_front
